@@ -1,6 +1,5 @@
 {
 	"name": "hypejunction/forms_validation",
-	"version": "4.0.0",
 	"type": "elgg-plugin",
 	"description": "Form validation components for Elgg",
 	"homepage": "http://hypejunction.com",
