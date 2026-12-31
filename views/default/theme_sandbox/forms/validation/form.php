@@ -1,13 +1,14 @@
 <?php
 
-echo elgg_view_input('plaintext', array(
+echo elgg_view_field([
+	'#type' => 'plaintext',
 	'required' => true,
 	'minlength' => 50,
 	'maxlength' => 100,
 	'rows' => 2,
-	'label' => 'About me',
-	'help' => 'Write a paragraph between 50 and 100 characters',
-));
+	'#label' => 'About me',
+	'#help' => 'Write a paragraph between 50 and 100 characters',
+]);
 
 $states = array(
 	'Alabama' => 'AL',
@@ -62,12 +63,13 @@ $states = array(
 	'Wyoming' => 'WY'
 );
 
-echo elgg_view_input('checkboxes', array(
+echo elgg_view_field([
+	'#type' => 'checkboxes',
 	'required' => true,
 	'data-parsley-mincheck' => '5',
 	'name' => 'state',
 	'options' => $states,
-	'label' => 'States',
-	'help' => 'Select minimum 5 states',
+	'#label' => 'States',
+	'#help' => 'Select minimum 5 states',
 	'align' => 'horizontal',
-));
+]);
